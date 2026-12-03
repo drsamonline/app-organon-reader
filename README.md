@@ -13,8 +13,13 @@
 
 # Organon Reader
 
-[![License: PolyForm Noncommercial 1.0.0](https://img.shields.io/badge/license-PolyForm%20Noncommercial%201.0.0-blue)](LICENSE)
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="app-organon-reader — An offline reader for the Organon of Medicine, sixth edition, in the 1922 Boericke translation — full-text search, bookmarks and notes, no network." width="100%">
+</p>
+<!-- visual:end -->
 
+[![License: PolyForm Noncommercial 1.0.0](https://img.shields.io/badge/license-PolyForm%20Noncommercial%201.0.0-blue)](LICENSE)
 
 ![Screenshot](docs/shot.png)
 **The Organon of Medicine in four English editions — Wheeler’s first (1913), Devrient’s fourth (1833), Dudgeon’s fifth (1849) and Boericke’s sixth (1922) — plus the second and third editions in Hahnemann’s German, Brunnow’s French of 1824, and a clearly labelled machine translation of each German edition. Searchable, bookmarkable and readable with the network off, and switchable while you read.** No account, no server, no telemetry. Open the page and read.
