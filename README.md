@@ -15,7 +15,7 @@
 
 <!-- visual:start -->
 <p align="center">
-  <img src="assets/readme/card.svg" alt="app-organon-reader — An offline reader for the Organon of Medicine, sixth edition, in the 1922 Boericke translation — full-text search, bookmarks and notes, no network." width="100%">
+  <img src="assets/readme/card.svg" alt="app-organon-reader: An offline reader for the Organon of Medicine, sixth edition, in the 1922 Boericke translation - full-text search, bookmarks and notes, no network." width="100%">
 </p>
 <!-- visual:end -->
 
